@@ -1,0 +1,15 @@
+# 签名与口令：绝对不能提交
+tools/xj.keystore
+tools/*.keystore
+tools/*.jks
+tools/*.p12
+*.idsig
+
+# 构建中间产物
+build/
+dist/
+*.apk.tmp
+
+# 系统垃圾
+.DS_Store
+Thumbs.db
